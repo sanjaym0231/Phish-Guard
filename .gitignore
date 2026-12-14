@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+scan_history.json
+.env
